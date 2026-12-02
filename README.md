@@ -74,7 +74,7 @@ You need access to an **Oracle Database** (it works with the free edition, Oracl
 ## 👥 Team
 
 - **Juan Diego Castaño Parra** · [GitHub](https://github.com/Carde1941)
-- **[Teammate's full name] García**
+- **Juan Daniel García**
 
 ---
 
