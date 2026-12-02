@@ -1,0 +1,22 @@
+-- XTablas
+drop table mantenimientos cascade constraints;
+drop table empresas_operadoras cascade constraints;
+drop table conductores cascade constraints;
+drop table vehiculos cascade constraints;
+drop table realiza cascade constraints;
+drop table zonales cascade constraints;
+drop table alimentadores cascade constraints;
+drop table troncales cascade constraints;
+drop table funcionarios cascade constraints;
+drop table vagones cascade constraints;
+drop table estaciones cascade constraints;
+drop table lineas cascade constraints;
+drop table rutas cascade constraints;
+drop table ingresa cascade constraints;
+drop table usuarios cascade constraints;
+drop table tarjetas cascade constraints;
+drop table tarifas cascade constraints;
+drop table departamentos cascade constraints;
+drop table llega cascade constraints;
+drop table tiene cascade constraints;
+drop table recargas cascade constraints;

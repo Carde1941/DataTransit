@@ -1,0 +1,10 @@
+drop package pc_vehiculo;
+drop package pc_usuario;
+drop package pc_tarjeta;
+drop package pc_tarifa;
+drop package pc_estacion;
+drop package pc_ruta;
+drop package pc_conductor;
+drop package pc_empresa_operadora;
+drop package pc_funcionario;
+drop package pc_mantenimiento;
